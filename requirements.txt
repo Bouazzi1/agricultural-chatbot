@@ -1,0 +1,10 @@
+datasets
+pandas
+scikit-learn
+matplotlib
+seaborn
+huggingface-hub
+transformers
+sentence-transformers
+torch
+numpy
